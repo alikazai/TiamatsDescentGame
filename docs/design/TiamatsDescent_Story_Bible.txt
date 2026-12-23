@@ -1,0 +1,104 @@
+Tiamat’s Descent Story Bible
+Dec 23, 2026 · @ali kazai
+Premise
+Four champions with every reason to resent each other hold one ziggurat against the sky itself, because the sky is Tiamat’s body and she is waking.
+In the Enuma Elish, Marduk kills the chaos goddess Tiamat and builds heaven and earth from her corpse. Tiamat’s Descent starts after the victory: the corpse-sky is cracking, a Rift has opened above Babylon’s last ziggurat, and her monster-children fall through it every night. The champions cannot win the war. They can only hold until dawn, and the night keeps resetting because the Tablet of Destinies, which governs fate and time, lies broken in pieces.
+Tone: mythic tragedy, spare and fatalistic but warm between the characters. Story arrives in fragments (a line at the Rite pop-up, a caption on the death screen, a lore page unlocked per run), never in long cutscenes. A player who skips all text still gets a complete arcade game.
+One-line hook for store pages: Marduk built the world on a corpse. Tonight it moves.
+The world
+The whole game happens in one place on one night: the Sacred Ziggurat, the last standing tier of a divine stair that once joined earth to heaven.
+The Ziggurat. A stepped stone terrace inlaid with lapis lazuli and carved with cuneiform. Its carvings are the gods’ own record of the war, and they change between runs as the story advances. It is the only ground that still obeys Marduk’s order.
+The sky (the Abzu). Marduk split Tiamat in two: one half became the heavens, the other the earth. The indigo void overhead is her body. The stars are Anu’s Light, fragments of the sky-god’s lamps stitched into her flesh to keep her quiet.
+The Rift. A wound opening at the top of the screen, widening as the night goes on. Tiamat’s children pour out of it as Chaos Shards, unfinished things that only take their true shape when they touch holy ground. Strike one in the air and it dissolves back into chaos. Let it land and it becomes the demon it was always going to be.
+The Tablet of Destinies. The artifact that fixes what will happen. Tiamat gave it to her general Kingu, Marduk took it, and in this story it has now shattered. Its shards fall with the stars, and each one buys the champions a little more night (the time pickup). While it is broken, fate stutters: the night repeats, and the dead are called back to the Ziggurat to stand again.
+Dawn. The timer is the night. Reaching zero is dawn, which the champions treat as victory even though the sky never fully heals. That is the arcade loop, and it is also the tragedy: they win the night, never the war.
+Backstory
+The champions’ grievances come from three myths that really are linked: the Enuma Elish, the Epic of Gilgamesh, and Ishtar’s rejection. The game ties them into one chain of cause and blame.
+Age	What happened	What it left behind
+Before the world	Apsu and Tiamat, fresh and salt water, are the only things that exist. Their children, the young gods, grow too loud.	Apsu is killed by his own descendants. Tiamat’s grief becomes war.
+The First War	Tiamat births eleven monsters and gives Kingu command and the Tablet of Destinies. Marduk volunteers to fight her if the gods make him king.	Marduk kills Tiamat, takes the Tablet, and builds heaven and earth from her body.
+The Wild and the King	Gilgamesh, two-thirds god, rules Uruk as a tyrant. The gods make Enkidu, a wild man of the steppe, to match him. They fight, then become inseparable.	Together they kill Humbaba, guardian of the Cedar Forest.
+The Rejection	Ishtar offers Gilgamesh marriage. He refuses, listing every lover she destroyed. Humiliated, she sends the Bull of Heaven against Uruk.	Gilgamesh and Enkidu kill the Bull. The gods demand a price.
+The Price	Enkidu is condemned and dies slowly. Gilgamesh sits with the body until it rots, then flees to find immortality and fails.	Gilgamesh and Ishtar each believe the other killed Enkidu. Both are right.
+The Long Peace	Marduk rules. The Tablet is kept in the Esagila, his temple. Ninsun, Gilgamesh’s divine mother, trains a line of scribes to read it.	The Heir is chosen from that line.
+The Breaking	The sky begins to crack. The Tablet shatters when the first Chaos Shard strikes the Esagila, and Marduk is gone.	Fate stops holding. The dead can return, and the night will not end.
+Marduk’s disappearance is the game’s central mystery. The champions do not know whether he fell, fled, or was never strong enough. The answer is saved for V2 (see the beats section).
+The four champions
+Each champion carries one wound from the backstory, wants something the night cannot give, and believes one thing that the story slowly breaks. Colours match the Codex character sheet.
+Champion	Wound	Wants	Believes (and must unlearn)	Power colour
+Ishtar	Her revenge on Gilgamesh cost Enkidu his life, and she was humiliated before the gods first	Forgiveness she will not ask for	A goddess answers to no one	Violet and gold star-fire
+Enkidu	Made by the gods, killed by the gods, remembers dying	To be a person, not a tool	I was only ever made to be used	Green and amber wildgrowth
+Gilgamesh	Watched his only equal die and could not stop it	Never to lose anyone again	Strength can beat death	Gold divine fire
+Ninsun’s Heir	Trained to read fate, never to act on it	To be more than a witness	I am only the record	Lapis blue script
+Ishtar, goddess of war and the evening star
+She came down from heaven to hold the Ziggurat because she cannot stand in heaven and watch it fall. Her violet star-fire is stained with Rift energy, so she is the only champion who can use Tiamat’s power, and it costs her a little more each night. She and Gilgamesh have not spoken since Uruk.
+Enkidu, the wild man
+The only champion who has truly died, so the night’s resets frighten him least and hurt him most: every return is another death he remembers. Green growth follows his blades because he was made from the steppe’s clay. He is gentle with the Heir and wary of both gods.
+Gilgamesh, king of Uruk
+Two-thirds divine and still afraid of the one thing he cannot fight. He holds the line closest to the Rift because he cannot stand to be the one who stepped back. Gold fire is his divine third, rising whenever he refuses to yield.
+Ninsun’s Heir, scribe of the Tablet
+Chosen from Ninsun’s priesthood to read the Tablet of Destinies aloud, and the only one who can still read its broken pieces. The Heir sees how the night is supposed to end and is the only champion who knows how little control anyone has. Name and background are open (see Open questions below). The blue script that crawls over the blades is the Tablet’s text, trying to finish itself.
+How they fit together
+• Gilgamesh and Ishtar are bound by Enkidu and blame each other for him.
+• Enkidu is the bridge: he forgave both before the game starts, and they find that harder to bear than anger.
+• The Heir is the neutral witness who has read all three of their endings and cannot tell them.
+• In co-op, a pairing barks system gives each pair a short exchange per run (Ishtar and Gilgamesh have six, built up over repeated nights).
+The enemy
+The antagonist is not a villain with a plan. Tiamat is grief given a body, and the monsters are what she does in her sleep.
+Tiamat. The sky. She never appears as a character until the final boss. Before that she is the Rift’s glow, the colour of the sky shifting through the night, and a low sound under the music that rises with the wave tier. Her motive is a mother’s: she wants her children back, and Marduk’s order stands in the way.
+Her children. The eleven monsters of the Enuma Elish (Basmu, Ugallu, Mushussu and the rest). They are not evil in their own minds; they are loyal. The Chaos Shard falling form is the child before it is allowed to become itself. The air-strike is a mercy and a loss, which is why it feels different from a ground kill: gold light, a soft chime, not a scream.
+Kingu, the general. Tiamat’s consort and the first holder of the Tablet. Marduk killed him and made humanity from his blood, so every champion carries a little of him. He is the V2 boss: a voice in the Rift that offers each champion exactly what they want, and the only enemy who talks.
+Humbaba, the Colossus. The Cedar Forest’s guardian, killed by Gilgamesh and Enkidu long ago. He returns as the first boss because the Rift raises the dead, and both champions recognise him. It is the first time the game shows what the Tablet’s breaking costs them.
+Telling the story through the game loop
+Every system in the GDD carries one line of story, so the player learns the myth by playing and never has to stop for it.
+Game system	Story meaning	How it surfaces
+Countdown timer	The night, until dawn	Sky colour shifts from indigo to pale gold as time runs down
+Run ends at zero	Dawn comes, the champions rest	Victory animation and a one-line dawn caption, different per champion
+Death and restart	The broken Tablet calls the fallen back to the same night	Death animation, then a caption such as “The night begins again”
+Anu’s Light (stars)	Fragments of the sky-god’s lamps	Collecting them literally relights the sky’s stars during the run
+Tablet Shards (time)	Pieces of fate buying more night	Each shard collected unlocks a line of cuneiform on the Ziggurat’s wall
+Divine Rites (level-up)	A god answers the champion’s call	Three boons, each named for a deity and phrased as a prayer, with one line of lore
+Chaos Shard air-strike	Mercy for a child of Tiamat	Gold flash, chime, shard dissolves into light
+Manifested demon	The child allowed to become what it was born to be	Ground crack, creature emerges, roar
+Score	The champion’s deeds inscribed on the wall	End screen shows the score as carved text
+Character select	Who stands on the Ziggurat tonight	Each champion has a one-line status, such as “Ishtar: has not spoken to Gilgamesh”
+Lore pages
+Each run unlocks fragments in a Chronicle screen, never during play. Fragments come from milestones (first air-strike, first Rite III, first boss, deaths per champion) and are written as inscriptions from the Ziggurat’s own wall. They carry the backstory table above in small pieces, and one of them per champion is a secret that only unlocks after that champion has died ten times.
+Co-op
+All four stand on the Ziggurat together on one night. The story is the same as solo, and the pairing barks (a short exchange when two specific champions are alive together) reveal the relationships. No dialogue interrupts play; barks are one line, shown above the champion’s head for two seconds.
+Story beats and endings
+The story advances along the same ladder the GDD already uses for difficulty, so nothing needs a separate progression system.
+1.  0 to 30s, Basmu. The night begins. Caption: “Hold until dawn.” Establishes the air-strike and the champion’s first line.
+2.  30 to 60s, Ugallu. The first demon that hits hard. The Ziggurat wall shows the first inscription of the First War.
+3.  60 to 90s, Mushussu. The sky turns violet and the Rift widens. Ishtar’s champion line changes here, because she feels it most.
+4.  90s, Humbaba (V2 boss). The first returned dead. Gilgamesh and Enkidu speak to him if either is in the run.
+5.  180s, the Storm Serpent (V2 boss). The first enemy that never lands, which reads as Tiamat testing the sky itself.
+6.  270s, the Eleven (V2 boss). All eleven children at once. The champions finally see how many there are and how loyal.
+7.  Post-boss, Kingu (V2 finale). The voice in the Rift offers each champion what they want. Beating him opens the true ending.
+The truth about Marduk
+Marduk was not killed and did not flee. He shattered the Tablet himself, because it fixed Tiamat’s fate to be killed again and again, and fixed the champions’ fates too. Breaking it freed everyone and cost the world its stable night. The cracked sky and the looping dead are the price of free will, and the champions are the only ones who can pay it.
+Endings
+There is one ending to the war and four personal epilogues, unlocked by finishing the Kingu fight with that champion.
+Champion	Epilogue
+Ishtar	Spends her divinity to seal the Rift and becomes the evening star, visible every night, never able to come down.
+Enkidu	Chooses to die at dawn, by his own choice this time, and the steppe grows over the Ziggurat.
+Gilgamesh	Stops fighting death. He returns to Uruk, tells the story of the night, and is remembered. That is his immortality.
+Ninsun’s Heir	Writes a new line on the Tablet: that Tiamat may rest. The sky closes gently, with no victory.
+The shared ending is the Heir’s line, in every epilogue. The sky does not die. It sleeps, which is the only outcome the Enuma Elish never allowed.
+Story milestones
+The MVP carries the story in about 60 short strings and no cutscenes. Everything else waits for V2.
+Milestone	Scope	Done when
+S1 (MVP)	One-line status per champion on the select screen (4 lines)	Each champion reads differently before play
+S2 (MVP)	Death caption and dawn caption per champion (8 lines, 2 variants each if time)	Dying and surviving feel different per champion
+S3 (MVP)	Lore line on every Rite boon (about 12 boons, 1 line each)	Every level-up teaches one myth fact
+S4 (MVP)	Sky colour shift from indigo to pale gold as the timer drops	Dawn is visible without reading
+S5 (MVP)	Chronicle screen with about 10 unlockable inscriptions from the backstory table	First run unlocks at least one
+S6 (V2)	Pairing barks for co-op (6 pairs, about 3 lines each)	Two champions together say something specific
+S7 (V2)	Humbaba boss intro and defeat lines, per champion	Gilgamesh and Enkidu react differently from Ishtar and the Heir
+S8 (V2)	Kingu finale, per-champion offer text, four epilogues	The ending changes by champion
+S9 (V2)	Champion secrets unlocked after 10 deaths each	Death count matters to the story
+Open questions
+• Ninsun’s Heir: name, gender and appearance. The Codex sheet shows a young figure with a headband and blue script; decide whether the player names them or they get a fixed name.
+• Humbaba as the first boss: he comes from the Gilgamesh epic, not the Enuma Elish. The GDD already lists “The Colossus (Humbaba)”, so keep him or swap in a Tiamat child.
+• Tone of the death screen: gentle (“the night begins again”) or bleak. This changes how replayable the loop feels.
+• Mythology accuracy: the sources disagree on the eleven monsters’ names and order. Pick one list and stay with it.
