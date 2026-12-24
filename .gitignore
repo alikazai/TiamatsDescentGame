@@ -23,3 +23,32 @@ mono_crash.*.json
 *.exe
 # Uncomment if your project does not version PCK files as runtime dependencies.
 # *.pck
+
+# Desktop builds and local IDE state
+bin/
+obj/
+build/
+dist/
+exports/
+*.pck
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Keep .uid and .png.import sidecars. Never commit credentials.
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+*.pfx
+*.p12
+*.keystore

@@ -1,0 +1,176 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://environments/sacred_ziggurat/sacred_ziggurat.tscn" id="arena"]
+[ext_resource type="PackedScene" path="res://ui/hud_study.tscn" id="hud"]
+[ext_resource type="Texture2D" path="res://characters/enkidu/enkidu.png" id="1"]
+[ext_resource type="Texture2D" path="res://characters/ishtar/ishtar.png" id="2"]
+[ext_resource type="Texture2D" path="res://characters/ninsuns_heir/ninsuns_heir.png" id="3"]
+[ext_resource type="Texture2D" path="res://characters/gilgamesh/gilgamesh.png" id="4"]
+[ext_resource type="Texture2D" path="res://enemies/basmu/basmu.png" id="5"]
+[ext_resource type="Texture2D" path="res://enemies/ugallu/ugallu.png" id="6"]
+[ext_resource type="Texture2D" path="res://enemies/mushussu/mushussu.png" id="7"]
+[ext_resource type="Texture2D" path="res://characters/enkidu/portrait.png" id="8"]
+[ext_resource type="Texture2D" path="res://characters/ishtar/portrait.png" id="9"]
+[ext_resource type="Texture2D" path="res://characters/ninsuns_heir/portrait.png" id="10"]
+[ext_resource type="Texture2D" path="res://characters/gilgamesh/portrait.png" id="11"]
+[ext_resource type="Texture2D" path="res://objects/chaos_shard/chaos_shard.png" id="12"]
+[ext_resource type="Texture2D" path="res://objects/pickups/anu_light_small.png" id="13"]
+[ext_resource type="Texture2D" path="res://objects/pickups/anu_light_large.png" id="14"]
+[ext_resource type="Texture2D" path="res://objects/pickups/tablet_shard.png" id="15"]
+[ext_resource type="Texture2D" path="res://effects/amber_trail.png" id="16"]
+[ext_resource type="Texture2D" path="res://effects/crescent_trail.png" id="17"]
+[ext_resource type="Texture2D" path="res://effects/lapis_trail.png" id="18"]
+[ext_resource type="Texture2D" path="res://effects/gold_impact.png" id="19"]
+[ext_resource type="Texture2D" path="res://effects/shard_break.png" id="20"]
+[ext_resource type="Texture2D" path="res://effects/star_collect.png" id="21"]
+[ext_resource type="Texture2D" path="res://effects/tablet_collect.png" id="22"]
+
+[node name="AssetPreview" type="Node2D"]
+
+
+[node name="Arena" parent="." instance=ExtResource("arena")]
+
+[node name="HudStudy" parent="." instance=ExtResource("hud")]
+
+[node name="Lineup" type="Node2D" parent="."]
+
+
+[node name="enkidu" type="Sprite2D" parent="Lineup"]
+position = Vector2(156, 980)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("1")
+offset = Vector2(0, -174)
+
+[node name="ishtar" type="Sprite2D" parent="Lineup"]
+position = Vector2(400, 980)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("2")
+offset = Vector2(0, -174)
+
+[node name="ninsuns_heir" type="Sprite2D" parent="Lineup"]
+position = Vector2(640, 980)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("3")
+offset = Vector2(0, -174)
+
+[node name="gilgamesh" type="Sprite2D" parent="Lineup"]
+position = Vector2(890, 980)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("4")
+offset = Vector2(0, -174)
+
+[node name="basmu" type="Sprite2D" parent="Lineup"]
+position = Vector2(1220, 980)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("5")
+offset = Vector2(0, -174)
+
+[node name="ugallu" type="Sprite2D" parent="Lineup"]
+position = Vector2(1470, 980)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("6")
+offset = Vector2(0, -174)
+
+[node name="mushussu" type="Sprite2D" parent="Lineup"]
+position = Vector2(1750, 980)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("7")
+offset = Vector2(0, -174)
+
+[node name="Portraits" type="Node2D" parent="."]
+
+
+[node name="enkidu" type="Sprite2D" parent="Portraits"]
+position = Vector2(100, 208)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("8")
+
+
+[node name="ishtar" type="Sprite2D" parent="Portraits"]
+position = Vector2(207, 208)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("9")
+
+
+[node name="ninsuns_heir" type="Sprite2D" parent="Portraits"]
+position = Vector2(314, 208)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("10")
+
+
+[node name="gilgamesh" type="Sprite2D" parent="Portraits"]
+position = Vector2(421, 208)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11")
+
+
+[node name="Objects" type="Node2D" parent="."]
+
+
+[node name="chaos_shard" type="Sprite2D" parent="Objects"]
+position = Vector2(760, 369)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("12")
+
+
+[node name="anu_light_small" type="Sprite2D" parent="Objects"]
+position = Vector2(895, 369)
+scale = Vector2(0.16, 0.16)
+texture = ExtResource("13")
+
+
+[node name="anu_light_large" type="Sprite2D" parent="Objects"]
+position = Vector2(1030, 369)
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("14")
+
+
+[node name="tablet_shard" type="Sprite2D" parent="Objects"]
+position = Vector2(1165, 369)
+scale = Vector2(0.23, 0.23)
+texture = ExtResource("15")
+
+
+[node name="Effects" type="Node2D" parent="."]
+
+
+[node name="amber_trail" type="Sprite2D" parent="Effects"]
+position = Vector2(156, 665)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("16")
+
+
+[node name="crescent_trail" type="Sprite2D" parent="Effects"]
+position = Vector2(400, 665)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("17")
+
+
+[node name="lapis_trail" type="Sprite2D" parent="Effects"]
+position = Vector2(640, 665)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("18")
+
+
+[node name="gold_impact" type="Sprite2D" parent="Effects"]
+position = Vector2(890, 665)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("19")
+
+
+[node name="shard_break" type="Sprite2D" parent="Effects"]
+position = Vector2(1220, 665)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("20")
+
+
+[node name="star_collect" type="Sprite2D" parent="Effects"]
+position = Vector2(1470, 665)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("21")
+
+
+[node name="tablet_collect" type="Sprite2D" parent="Effects"]
+position = Vector2(1750, 665)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("22")

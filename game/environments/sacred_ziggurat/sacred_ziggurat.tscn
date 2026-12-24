@@ -1,0 +1,236 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://environments/sacred_ziggurat/storm.png" id="1"]
+[ext_resource type="Texture2D" path="res://environments/sacred_ziggurat/chaos_rift.png" id="2"]
+[ext_resource type="Texture2D" path="res://environments/sacred_ziggurat/distant_city.png" id="3"]
+[ext_resource type="Texture2D" path="res://environments/sacred_ziggurat/river.png" id="4"]
+[ext_resource type="Texture2D" path="res://environments/sacred_ziggurat/gate.png" id="5"]
+[ext_resource type="Texture2D" path="res://environments/sacred_ziggurat/banner.png" id="6"]
+[ext_resource type="Texture2D" path="res://environments/sacred_ziggurat/platform.png" id="7"]
+
+[node name="SacredZiggurat" type="Node2D"]
+
+
+[node name="Storm" type="Sprite2D" parent="."]
+position = Vector2(960, 540)
+scale = Vector2(1, 1)
+texture = ExtResource("1")
+
+
+[node name="ChaosRift" type="Sprite2D" parent="."]
+position = Vector2(960, 115)
+scale = Vector2(1, 1)
+texture = ExtResource("2")
+
+
+[node name="DistantCity" type="Sprite2D" parent="."]
+position = Vector2(960, 635)
+scale = Vector2(1, 1)
+texture = ExtResource("3")
+modulate = Color(0.68, 0.74, 0.83, 1)
+
+[node name="River" type="Sprite2D" parent="."]
+position = Vector2(960, 635)
+scale = Vector2(1, 1)
+texture = ExtResource("4")
+modulate = Color(0.68, 0.74, 0.83, 1)
+
+[node name="Architecture" type="Sprite2D" parent="."]
+position = Vector2(960, 635)
+scale = Vector2(1, 1)
+texture = ExtResource("5")
+modulate = Color(0.68, 0.74, 0.83, 1)
+
+[node name="Details" type="Sprite2D" parent="."]
+position = Vector2(960, 635)
+scale = Vector2(1, 1)
+texture = ExtResource("6")
+modulate = Color(0.68, 0.74, 0.83, 1)
+
+[node name="Atmosphere" type="Node2D" parent="."]
+
+
+[node name="Ember1" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(673, 593)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember2" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1346, 726)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember3" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(99, 859)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember4" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(772, 522)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember5" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1445, 655)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember6" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(198, 788)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember7" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(871, 921)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember8" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1544, 584)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember9" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(297, 717)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember10" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(970, 850)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember11" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1643, 513)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember12" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(396, 646)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember13" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1069, 779)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember14" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1742, 912)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember15" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(495, 575)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember16" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1168, 708)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember17" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1841, 841)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember18" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(594, 504)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember19" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1267, 637)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember20" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(20, 770)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember21" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(693, 903)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember22" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1366, 566)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember23" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(119, 699)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember24" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(792, 832)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember25" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1465, 495)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember26" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(218, 628)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember27" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(891, 761)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember28" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1564, 894)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember29" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(317, 557)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember30" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(990, 690)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember31" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1663, 823)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember32" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(416, 486)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember33" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1089, 619)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember34" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1762, 752)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember35" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(515, 885)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="Ember36" type="Polygon2D" parent="Atmosphere"]
+position = Vector2(1188, 548)
+polygon = PackedVector2Array(-2, 1, 3, -4, 1, 2)
+color = Color(1, 0.69, 0.32, 0.65)
+
+[node name="PlatformSurface" type="Sprite2D" parent="."]
+position = Vector2(960, 1030)
+scale = Vector2(1, 1)
+texture = ExtResource("7")

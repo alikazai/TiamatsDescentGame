@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.sln text eol=crlf
+*.png binary
+*.jpg binary
+*.pdf binary
+*.docx binary
+*.kra binary
+*.psd binary
+*.wav binary
+*.ogg binary
+*.res binary
+*.scn binary
+docs/design/TiamatsDescent_Story_Bible.txt -text
